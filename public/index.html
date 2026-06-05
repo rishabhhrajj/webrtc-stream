@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<title>Broadcaster</title>
+</head>
+
+<body>
+
+<h1>Camera Stream</h1>
+
+<video
+id="localVideo"
+autoplay
+playsinline
+muted
+width="700"
+style="border:1px solid black">
+</video>
+
+<script>
+
+window.role =
+"broadcaster";
+
+</script>
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
